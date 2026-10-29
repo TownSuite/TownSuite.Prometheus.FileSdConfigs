@@ -6,7 +6,7 @@
         <ImplicitUsings>enable</ImplicitUsings>
         <Nullable>disable</Nullable>
         <PublishTrimmed>false</PublishTrimmed>
-		<Version>26.0.3</Version>
+		<Version>26.0.4</Version>
     </PropertyGroup>
 
     <ItemGroup>
